@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#0a0a0b" />
+    <title>WayVibe — offline</title>
+    <style>
+      html, body { height: 100%; margin: 0; background: #0a0a0b; color: #fff; font-family: -apple-system, "SF Pro Display", Inter, system-ui, sans-serif; }
+      main { min-height: 100%; display: grid; place-content: center; text-align: center; padding: 24px; gap: 10px; }
+      img { width: 84px; height: 84px; border-radius: 20px; margin: 0 auto 8px; }
+      h1 { font-size: 28px; margin: 0; letter-spacing: -0.02em; }
+      p { margin: 0; color: rgba(235,235,245,.6); }
+      button { margin-top: 18px; background: #fa2d48; border: 0; color: #fff; padding: 12px 22px; border-radius: 999px; font-weight: 600; font-size: 15px; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <img src="/pwa-icon/192" alt="WayVibe" />
+      <h1>You're offline</h1>
+      <p>WayVibe needs a connection to stream music.</p>
+      <div><button onclick="location.reload()">Try again</button></div>
+    </main>
+  </body>
+</html>
